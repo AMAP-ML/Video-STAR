@@ -53,7 +53,7 @@ Unlike prior methods that treat actions as monolithic entities, Video-STAR innov
 - **Multi-Tool Integration**: Dynamically invokes pose estimation, human detection, and online retrieval
 - **Agentic RL Training**: GRPO with hierarchical rewards balancing accuracy, format, tool-usage, and sub-motion relevance
 - **Cold-Start SFT**: Supervised fine-tuning before RL to stabilize tool invocation
-- **Multi-Dataset Support**: Trained and evaluated on HMDB-51, UCF-101, Kinetics-400, Kinetics-600, and SSv2
+- **Multi-Dataset Support**: Trained and evaluated on HMDB-51, UCF-101, Kinetics-400, Kinetics-600, and SSv2 
 
 ---
 
@@ -356,7 +356,7 @@ python 11.py ./results/
 
 - **Base Model**: Qwen2.5-VL-3B-Instruct / Qwen2.5-VL-7B-Instruct
 - **Training Samples**: 5,000 videos (reused for SFT and RL)
-- **Hardware**: 8 × NVIDIA H20 GPUs (90GB memory each)
+- **Hardware**: 8 × NVIDIA H20 GPUs (96GB memory each)
 - **Batch Size**: 8
 - **Learning Rate**: 5e-7
 - **Training Iterations**: 600 (1 epoch)
@@ -459,4 +459,4 @@ We sincerely appreciate the contributions of the open-source community:
 - [HMDB-51](https://serre-lab.med.harvard.edu/resources/projects/HMDB51/)
 - [UCF-101](https://www.crcv.ucf.edu/research/data-sets/ucf101/)
 - [Kinetics Dataset](https://deepmind.com/research/open-source/kinetics)
-- [Something-Something V2](https://developer.qualcomm.com/software/avc-decoder/something-something-v2)
+- [Something-Something V2](https://developer.qualcomm.com/software/avc-decoder/something-something-v2) 
